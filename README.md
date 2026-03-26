@@ -11,7 +11,8 @@
 - Full Stack Developer
 - Backend Developer (Python / FastAPI / Django)
 - Learning DevOps & Cloud
-- Interested in AI / System Design
+- Interested in AI /DevOps/ Web Development/ Software Development 
+  
 
 ---
 
@@ -42,11 +43,7 @@ MySQL • Docker • Kubernetes • Git • Linux • AI / ML
 
 ---
 
-## 🔥 Streak
 
-![streak](https://streak-stats.demolab.com/?user=Ramdubey1709&theme=tokyonight)
-
----
 
 ## 📈 Activity Graph
 
@@ -55,12 +52,16 @@ MySQL • Docker • Kubernetes • Git • Linux • AI / ML
 ---
 
 ## 🚀 Projects
-
+  COMPLETED
+  ---------
 - HOBBIZZ Project
 - Major Project
+-  File Encryption Java
+
+  IN PROGRESS
+  ------------
 - FastAPI Backend
-- File Encryption Java
-- Web Development Project
+- Web Development Project 
 - DevOps Docker Project
 
 ---
@@ -68,8 +69,8 @@ MySQL • Docker • Kubernetes • Git • Linux • AI / ML
 ## 📫 Contact
 
 GitHub: https://github.com/Ramdubey1709  
-LinkedIn: add-link-here  
-Email: add-email-here  
+LinkedIn: https://www.linkedin.com/in/ramdubey1709 
+Email: ramdubey1709@gmail.com
 
 ---
 
